@@ -28,7 +28,10 @@ Uma Landing Page de alta conversão para uma cantina italiana.
 
 ### 📊 Minhas Estatísticas no GitHub
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=albertogoncalvesmg&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?### 📊 Minhas Estatísticas no GitHub
+<p align="left">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=albertogoncalvesmg&show_icons=true&theme=dark&include_all_commits=true" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=albertogoncalvesmg&layout=compact&theme=dark" /></p>
 </div>
 
 ---
